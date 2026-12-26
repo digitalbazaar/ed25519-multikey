@@ -1,5 +1,11 @@
 # @digitalbazaar/ed25519-multikey ChangeLog
 
+## 1.3.2 - 2026-xx-xx
+
+### Changed
+- Sign and verify in the libuv threadpool in Node.js instead of blocking the
+  main thread.
+
 ## 1.3.1 - 2025-01-26
 
 ### Fixed
